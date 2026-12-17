@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Powerlifting Session Analytics (BMS, Sai & Sasi)",
+  "description": "Interactive powerlifting training dashboard remixing Folio with session records across BMS, Sai, and Sasi (Weeks 1–2): 245 working sets, 78,240 kg tonnage, intensity heatmaps, % 1RM regression, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
